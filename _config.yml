@@ -15,14 +15,14 @@ url: "" # the base hostname & protocol for your site, e.g. http://example.com
 
 #-------------------------------
 # About Section
-subtitle: Data Science <span style="color:#f58506"> Portfolio </span>
+subtitle: Data Analyst <span style="color:#f58506"> Portfolio </span>
 location: "Manchester, UK"
 resume_url: /docs/azlina_cv.docx
-avatar_image: /img/portrait.JPG
+avatar_image: /img/portrait.jpg
 
 #-------------------------------
 # Contact links
-linkedln: "https://linkedln.com/in/azlina-shamsudian-7ab0a370" # Add your linkedln handle
+linkedln: "www.linkedin.com/in/azlina-shamsudian-7ab0a370" # Add your linkedln handle
 github: "https://github.com/azlina-shamsudian/azlina-shamsudian.github.io"  # Add your github handle
 
 paginate: 6
